@@ -1,6 +1,6 @@
 # Leandro Blandi · Portfolio
 
-Portfolio one-page bilingüe (ES/EN) — Angular 22, Tailwind CSS v4, Transloco y GSAP. Se prerenderiza a HTML estático (`/es`, `/en`) y se publica en GitHub Pages (`https://leandroblandi.me`).
+Portfolio one-page bilingüe (ES/EN) — Angular 22, Tailwind CSS v4, Transloco y GSAP. Se prerenderiza a HTML estático (`/es`, `/en`) y se publica en GitHub Pages (`https://leandroblandi.github.io`).
 
 ## Comandos
 
@@ -27,6 +27,4 @@ Portfolio one-page bilingüe (ES/EN) — Angular 22, Tailwind CSS v4, Transloco 
 ## Deploy (GitHub Pages)
 
 1. **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-2. **Settings → Pages → Custom domain:** `leandroblandi.me` → activar **Enforce HTTPS** cuando GitHub emita el certificado.
-3. DNS (Namecheap): registros `A` del apex a `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` y `CNAME` de `www` a `leandroblandi.github.io`.
-4. Cada push a `main` publica el sitio; también se puede correr a mano desde **Actions → Deploy to GitHub Pages → Run workflow**.
+2. Cada push a `main` publica el sitio; también se puede correr a mano desde **Actions → Deploy to GitHub Pages → Run workflow**.

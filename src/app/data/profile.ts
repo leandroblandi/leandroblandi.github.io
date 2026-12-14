@@ -4,7 +4,7 @@ export const DEFAULT_LANG: Lang = 'es';
 export const isLang = (value: unknown): value is Lang => LANGS.includes(value as Lang);
 
 export const SITE = {
-  url: 'https://leandroblandi.me',
+  url: 'https://leandroblandi.github.io',
   name: 'Leandro Blandi',
   email: 'leandronblandi@gmail.com',
   github: 'https://github.com/leandroblandi/',

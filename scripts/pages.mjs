@@ -14,7 +14,7 @@ writeFileSync(
     <meta charset="utf-8" />
     <title>Leandro Blandi · Backend Engineer</title>
     <meta name="robots" content="noindex" />
-    <link rel="canonical" href="https://leandroblandi.me/es/" />
+    <link rel="canonical" href="https://leandroblandi.github.io/es/" />
     <script>
       var langs = navigator.languages || [navigator.language];
       var lang = langs.find(function (l) { return /^(es|en)/i.test(l); });
